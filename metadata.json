@@ -1,0 +1,6 @@
+{
+  "name": "Sudoku CSP Solver",
+  "description": "An interactive Sudoku puzzle game and solver using Constraint Satisfaction Problem (CSP) algorithms.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
